@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: pamyat-na-ruke
+    runtime: static
+    plan: free
+    buildCommand: echo "Static site ready"
+    staticPublishPath: ./public
